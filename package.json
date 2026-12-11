@@ -1,0 +1,6 @@
+{
+  "name": "origami-archer-3d",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "3D Origami Archer character model and WebGL2 studio viewer"
+}
